@@ -4,3 +4,8 @@ __pycache__/
 regle_copie*.pdf
 reference/*.log
 reference/decisive_guide_cache.json
+
+# Jeux de donnees regenerables (voir reference/gen_*.py)
+*.npz
+*.pkl
+!weights.npz

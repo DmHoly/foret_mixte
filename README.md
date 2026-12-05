@@ -1,5 +1,7 @@
 # Forêt Mixte : moteur, simulateur et bots
 
+[![CI](https://github.com/DmHoly/foret_mixte/actions/workflows/ci.yml/badge.svg)](https://github.com/DmHoly/foret_mixte/actions/workflows/ci.yml)
+
 Implémentation Python du jeu de cartes *Forêt Mixte* (Lookout Games / Asmodee) :
 moteur de scoring vérifié contre une référence externe, simulateur de partie
 complet, et une lignée de bots qui se sont battus les uns contre les autres
